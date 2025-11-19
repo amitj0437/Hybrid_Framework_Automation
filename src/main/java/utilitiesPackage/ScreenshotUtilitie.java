@@ -26,7 +26,6 @@ public class ScreenshotUtilitie {
 		File destination = new File("C:\\Users\\amitj\\OneDrive\\Desktop\\Demo_Test\\automation_work\\src\\main\\java\\resources\\Screenshot\\sc_"+timeStamp+".png");
 		FileUtils.copyFile(source, destination);
 		
-		
 	}
 
 }
